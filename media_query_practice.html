@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Media Query Lab</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #eeeeee;
+        color: #222222;
+      }
+
+      .page {
+        width: 90%;
+        max-width: 1000px;
+        margin: 0 auto;
+        background-color: white;
+        padding: 30px;
+      }
+
+      .site-header {
+        border-bottom: 3px solid #222222;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+      }
+
+      .site-header h1 {
+        margin: 0;
+        font-size: 36px;
+      }
+
+      .site-header p {
+        font-size: 18px;
+        color: #666666;
+      }
+
+      .main-nav {
+        border-bottom: 2px solid #999999;
+        padding-bottom: 15px;
+        margin-bottom: 30px;
+      }
+
+      .main-nav a {
+        display: inline-block;
+        background-color: #333333;
+        color: white;
+        text-decoration: none;
+        padding: 10px 15px;
+        margin-right: 10px;
+      }
+
+      .main {
+        margin-bottom: 30px;
+      }
+
+      .intro-box {
+        border: 2px solid #444444;
+        padding: 20px;
+        margin-bottom: 30px;
+        background-color: #fafafa;
+      }
+
+      .intro-box h2 {
+        font-size: 28px;
+        margin-top: 0;
+      }
+
+      .keyword {
+        display: inline-block;
+        border: 1px solid #777777;
+        padding: 6px 10px;
+        margin: 5px;
+        background-color: #eeeeee;
+      }
+
+      .content-section {
+        margin-bottom: 30px;
+      }
+
+      .content-card {
+        display: inline-block;
+        width: 30%;
+        margin-right: 3%;
+        vertical-align: top;
+        border-right: 2px solid #bbbbbb;
+        padding-right: 15px;
+      }
+
+      .content-card:last-child {
+        margin-right: 0;
+        border-right: none;
+      }
+
+      .content-card h3 {
+        font-size: 22px;
+      }
+
+      .side-note {
+        border: 2px dashed #555555;
+        padding: 20px;
+        background-color: #f7f7f7;
+      }
+
+      .side-note h2 {
+        font-size: 24px;
+        margin-top: 0;
+      }
+
+      .site-footer {
+        border-top: 3px solid #222222;
+        padding-top: 15px;
+        text-align: center;
+        font-size: 14px;
+        color: #777777;
+      }
+
+      /* 문제 1번: 화면 너비가 800px 이하일 때 작성 */
+       @media (max-width:800px) {
+        .content-card {
+        display: block;
+        width: 100%;
+        border-right: none;
+        }
+         .intro-box {
+        border: none;
+        }
+       .site-header h1 {
+        font-size: 20px;
+        }
+        }
+
+      /* 문제 2번: 화면 너비가 600px 이하일 때 작성 */
+    @media (max-width:600px) {
+        .main-nav a {
+        display: block;
+        margin-bottom: 10px;
+        text-align: center; 
+        }
+        .keyword {
+        display: block;
+        text-align: center;
+        }
+        }
+
+      /* 문제 3번: 화면 너비가 480px 이하일 때 작성 */
+      @media (max-width:480px) {
+      .page {
+        width: 100%;
+        padding: 20px;
+      }
+      .site-header {
+        border-bottom: none;
+      }
+       .site-header h1 {
+        font-size: 20px;
+      }
+      .side-note {
+        border: none;
+      }
+      .site-footer {
+        border-top: none;
+        font-size: 8px;
+      }
+      }
+
+
+    </style>
+  </head>
+
+  <body>
+    <div class="page">
+      <header class="site-header">
+        <h1>Web Design Course</h1>
+        <p>HTML and CSS basic practice page</p>
+      </header>
+
+      <nav class="main-nav">
+        <a href="#">Home</a>
+        <a href="#">Lecture</a>
+        <a href="#">Project</a>
+        <a href="#">Contact</a>
+      </nav>
+
+      <main>
+        <section class="intro-box">
+          <h2>About This Page</h2>
+          <p>
+            This page is used for practicing basic CSS layout and responsive design. Students can observe how the page
+            changes depending on the browser width.
+          </p>
+
+          <p>
+            <span class="keyword">HTML</span>
+            <span class="keyword">CSS</span>
+            <span class="keyword">Responsive</span>
+            <span class="keyword">Media Query</span>
+          </p>
+        </section>
+
+        <section class="content-section">
+          <article class="content-card">
+            <h3>HTML</h3>
+            <p>
+              HTML is used to define the structure of a web page. Headings, paragraphs, links, and sections are created
+              with HTML tags.
+            </p>
+          </article>
+
+          <article class="content-card">
+            <h3>CSS</h3>
+            <p>
+              CSS is used to design the appearance of a web page. Colors, borders, spacing, and font sizes can be
+              controlled with CSS.
+            </p>
+          </article>
+
+          <article class="content-card">
+            <h3>Responsive Design</h3>
+            <p>Responsive design allows a web page to change its layout depending on the screen size of the device.</p>
+          </article>
+        </section>
+
+        <aside class="side-note">
+          <h2>Class Notice</h2>
+          <p>Please check the lecture materials before class and prepare your source code file.</p>
+        </aside>
+      </main>
+
+      <footer class="site-footer">Frontend Basic Practice</footer>
+    </div>
+  </body>
+</html>
